@@ -1,12 +1,15 @@
 # Entorno virtual
 .venv/
 
-# Salidas de YOLO, pesos y temporales
+# Salidas de YOLO, pesos, vídeos y temporales
 runs/
+weights/
 *.pt
+*.avi
+*.mp4
 bus.jpg
 
-# Dataset procesado y cachés de Ultralytics
+# Dataset procesado y cachés de Ultralytics / Python
 dataset/
 *.cache
 __pycache__/
